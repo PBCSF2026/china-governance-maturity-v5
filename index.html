@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#26384b" />
+  <meta name="description" content="中国省域绿色治理成熟度评估预测报告（2025-2060）GitHub Pages 发布入口。" />
+  <title>中国省域绿色治理成熟度评估预测报告（2025-2060）</title>
+  <style>
+    :root {
+      --bg: #f3f1ec;
+      --panel: rgba(255,255,255,0.96);
+      --ink: #222a33;
+      --muted: #5d6772;
+      --line: rgba(34,42,51,0.10);
+      --brand: #34485c;
+      --brand-2: #26384b;
+      --accent: #796247;
+      --shadow: 0 18px 42px rgba(38,56,75,0.08);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #efede7 0%, #f7f5f1 46%, #f2f0ea 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .shell {
+      width: min(920px, 100%);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 34px 36px 24px;
+      background: linear-gradient(135deg, #26384b 0%, #34485c 62%, #4a5f72 100%);
+      color: #fff;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 3vw, 2.6rem);
+      line-height: 1.28;
+      letter-spacing: 0.02em;
+    }
+
+    .hero p {
+      margin: 12px 0 0 0;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: rgba(255,255,255,0.92);
+    }
+
+    .content {
+      padding: 28px 36px 34px;
+    }
+
+    .kicker {
+      margin: 0 0 14px 0;
+      color: var(--brand);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .card {
+      display: block;
+      padding: 20px 22px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: #fff;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 24px rgba(38,56,75,0.05);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px rgba(38,56,75,0.08);
+      border-color: rgba(52,72,92,0.22);
+    }
+
+    .card h2 {
+      margin: 0 0 10px 0;
+      font-size: 1.18rem;
+      color: var(--brand-2);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.72;
+      font-size: 0.96rem;
+    }
+
+    .footer {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 760px) {
+      body { padding: 16px; }
+      .hero, .content { padding: 24px 22px; }
+      .actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <h1>中国省域绿色治理成熟度评估预测报告（2025-2060）</h1>
+      <p>本研究将国家治理、社会治理与绿色转型置于统一分析框架。省域治理图景、类型划分与年度演进曲线以 PyPSA-China-PIK 2025 至 2060 年年度场景模拟为主轴，并接入省级 CGE 水-碳结果，用以检验碳中和约束、工业用水变化与省域协同治理之间的路径关系。本研究兼具学术性和通识性，既适用于气候变化和“双碳”领域的学术研究，亦可辅助政府机构做政策评估。</p>
+    </section>
+    <section class="content">
+      <p class="kicker">GitHub Pages 发布入口</p>
+      <p class="lead">
+        本站同时提供桌面版与手机版页面。桌面版适合大屏阅读与图表比对，手机版适合手机浏览器与微信内打开。
+        若页面未自动跳转，请直接选择下列版本进入。
+      </p>
+      <div class="actions">
+        <a class="card" href="./desktop.html">
+          <h2>桌面版报告</h2>
+          <p>适合电脑端阅读，保留更完整的横向排版、图表密度与省域比较体验。</p>
+        </a>
+        <a class="card" href="./mobile.html">
+          <h2>手机版报告</h2>
+          <p>适合手机端与微信环境打开，版式更紧凑，交互区域更适合触屏浏览。</p>
+        </a>
+      </div>
+      <div class="footer">
+        直接链接：<a href="./desktop.html">desktop.html</a> ｜ <a href="./mobile.html">mobile.html</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var isNarrow = window.matchMedia && window.matchMedia("(max-width: 760px)").matches;
+      var target = isNarrow ? "./mobile.html" : "./desktop.html";
+      window.setTimeout(function () {
+        if (window.location.pathname.endsWith("/") || /index\.html$/i.test(window.location.pathname)) {
+          window.location.replace(target);
+        }
+      }, 900);
+    })();
+  </script>
+</body>
+</html>
